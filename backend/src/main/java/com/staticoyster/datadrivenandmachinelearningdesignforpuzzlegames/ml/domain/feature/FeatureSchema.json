@@ -1,0 +1,96 @@
+{
+  "feature_version": "v1",
+  "features": [
+    {
+      "name": "level",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "static",
+      "required": true
+    },
+    {
+      "name": "levelType",
+      "dtype": "enum",
+      "transform": "one_hot_encoding",
+      "source": "static",
+      "required": true
+    },
+    {
+      "name": "levelObjectiveAmount",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "static",
+      "required": true
+    },
+    {
+      "name": "hasBooster",
+      "dtype": "boolean",
+      "transform": "binary_encoding",
+      "source": "static",
+      "required": true
+    },
+    {
+      "name": "hasBlocker",
+      "dtype": "boolean",
+      "transform": "binary_encoding",
+      "source": "static",
+      "required": true
+    },
+    {
+      "name": "moveLimit",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "static",
+      "required": true
+    },
+    {
+      "name": "moveMade",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": true
+    },
+    {
+      "name": "specialCandyMatchedAmount",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": true
+    },
+    {
+      "name": "comboCombinedAmount",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": true
+    },
+    {
+      "name": "boosterUsedAmount",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": true
+    },
+    {
+      "name": "objectiveProgressAmount",
+      "dtype": "int",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": true
+    },
+    {
+      "name": "moveProgress",
+      "dtype": "double",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": false
+    },
+    {
+      "name": "objectiveProgressRatio",
+      "dtype": "double",
+      "transform": "no_preprocessing",
+      "source": "runtime",
+      "required": false
+    }
+  ]
+}

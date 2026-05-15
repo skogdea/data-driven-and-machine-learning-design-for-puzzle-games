@@ -1,0 +1,5 @@
+package com.staticoyster.datadrivenandmachinelearningdesignforpuzzlegames.game.domain.boardelement.primaryelement;
+
+import com.staticoyster.datadrivenandmachinelearningdesignforpuzzlegames.game.domain.boardelement.BoardElement;
+
+public interface PrimaryElement extends BoardElement {}

@@ -1,0 +1,52 @@
+HELP.md
+.gradle
+build/
+!backend/gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+*.pyc
+__pycache__/
+*.py[cod]
+
+### automation script
+automation
+
+candy-crush-local-dev/data/
+game_server/data_generator/producer_error.log
+ml_service/win_prediction_service/export
+ml_service/win_prediction_service/feature_importance.png
+ml_service/win_prediction_service/win_prediction_artifact.joblib
+
+backend/src/main/resources/application-local.properties
+ml_service/.env
